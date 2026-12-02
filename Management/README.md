@@ -1,7 +1,7 @@
 # HackTheBox — Management
 
 **OS:** Linux (Ubuntu)  
-**Difficulty:** Hard  
+**Difficulty:** Easy
 **Date Completed:** December 2026
 
 ---
@@ -130,6 +130,6 @@ cat /tmp/root_backup/root.txt
 1. **Patch Bypass Analysis:** Never assume a patched application is secure. If a patch only sanitizes one specific input parameter (`jato.pageSession`) but misses parallel parameters (`jato.clientSession`) that reach the same vulnerable sink, the vulnerability remains exploitable.
 2. **Application-Specific Decryption:** When cryptographic implementations are custom (e.g., GLPI's specific AES IV/padding handling), using the application's own source code (via PHP CLI) is vastly superior to attempting to reverse-engineer the crypto manually.
 3. **Sudo Argument Injection:** Restricting paths in `sudo` commands is a dangerous practice, especially with tools that process arguments sequentially or have built-in remote execution features (like `--remote-schema`). Always ensure the exact command is specified without wildcards.
-## Root flag retrieved
+   
 <img width="526" height="542" alt="image" src="https://github.com/user-attachments/assets/f276aea2-fc24-4ed7-8c77-da0ebde9ffad" />
 
