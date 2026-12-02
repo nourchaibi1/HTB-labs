@@ -18,6 +18,8 @@ An aggressive full-port Nmap scan revealed several open ports, including standar
 
 ```bash
 nmap -sC -sV -p- --min-rate 5000 10.129.160.193 -oN full_scan.txt
+```
+
 Key Open Ports:
 
 22/tcp — OpenSSH (Ubuntu)
