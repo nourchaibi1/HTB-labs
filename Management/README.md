@@ -53,7 +53,7 @@ python3 openam_check.py -url https://sso.management.htb/openam/authservice -c "i
 # Output: uid=996(openam) gid=987(openam) groups=987(openam)
 A reverse shell was established via Bash TCP to allow for easier enumeration.
 
-🔑 Lateral Movement (GLPI & Credential Decryption)
+## 🔑 Lateral Movement (GLPI & Credential Decryption)
 With a shell as openam, the filesystem was enumerated for configuration files. The machine was hosting an instance of GLPI (IT Asset Management) at /opt/glpi.
 
 1. Extracting Database Credentials
@@ -86,7 +86,7 @@ ssh owen@10.129.160.193
 # Password: WpczC40GhTbk
 User flag retrieved from /home/owen/user.txt.
 
-🚀 Privilege Escalation (rdiff-backup Argument Injection)
+## 🚀 Privilege Escalation (rdiff-backup Argument Injection)
 Running sudo -l as owen revealed a highly restrictive but vulnerable sudo rule:
 
 text
@@ -101,4 +101,6 @@ This successfully mirrored the /root directory to /tmp/root_backup, allowing us 
 
 bash
 cat /tmp/root_backup/root.txt
-Root flag retrieved.
+## Root flag retrieved
+<img width="526" height="542" alt="image" src="https://github.com/user-attachments/assets/f276aea2-fc24-4ed7-8c77-da0ebde9ffad" />
+
